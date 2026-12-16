@@ -1,5 +1,4 @@
 /// <reference types="cypress" />
-// Active l'autocomplétion Cypress dans l'éditeur.
 
 // cy.dataCy('nom') = cy.get('[data-cy=nom]') (voir cypress/support/commands.js).
 
